@@ -68,8 +68,8 @@
   },
      "A33XY": {
     "Displays": [
-      { "ID": "rbxassetid://127538194997887", "Num": "A33x", "Chi": "機場", "Eng": "AIRPORT", "Delay": 4 },
-      { "ID": "rbxassetid://18120876711", "Num": "A33x", "Chi": "航展城", "Eng": "AIRPORT EXPO", "Delay": 2.5 }
+      { "ID": "rbxassetid://124995538700402", "Num": "A33x", "Chi": "機場", "Eng": "AIRPORT", "Delay": 4 },
+      { "ID": "rbxassetid://110466185533176", "Num": "A33x", "Chi": "航展城", "Eng": "AIRPORT EXPO", "Delay": 2.5 }
     ],
     "Fares": {
        "1": { "Full": "$26.3", "Half": "$13.2", "Para": "1/2" },
@@ -79,8 +79,9 @@
   },
     "A33XZ": {
     "Displays": [
-      { "ID": "rbxassetid://128930253260900", "Num": "A33x", "Chi": "貢景站", "Eng": "KUNG KING STATION", "Delay": 4 },
-      { "ID": "rbxassetid://83337768543599", "Num": "A33x", "Chi": "經:亞馬喇", "Eng": "VIA: FERRIRA", "Delay": 2.5 }
+      { "ID": "rbxassetid://123729339882681", "Num": "A33x", "Chi": "貢景站", "Eng": "KUNG KING STATION", "Delay": 4 },
+      { "ID": "rbxassetid://79868694118525", "Num": "A33x", "Chi": "經:亞馬喇", "Eng": "VIA: FERRIRA", "Delay": 2.5 },
+      { "ID": "rbxassetid://98028490498721", "Num": "A33x", "Chi": "經:貢景 轉乘", "Eng": "▶▶安盛口岸", "Delay": 2.5 }
     ],
     "Fares": {
        "1": { "Full": "$28.9", "Half": "$14.5", "Para": "1/2" },
