@@ -709,8 +709,9 @@
   },
     "290ATZ": {
     "Displays": [
-      { "ID": "rbxassetid://134224146848920", "Num": "290ᴀ", "Chi": "置安花園", "Eng": "CHI ON GARDEN", "Delay": 4 },
-       { "ID": "rbxassetid://90105618868862", "Num": "290ᴀ", "Chi": "經:發水", "Eng": "VIA: FAAT SHUI", "Delay": 2.5 }
+      { "ID": "rbxassetid://124818414400758", "Num": "290ᴀ", "Chi": "置安花園", "Eng": "CHI ON GARDEN", "Delay": 4 },
+       { "ID": "rbxassetid://106014528984522", "Num": "290ᴀ", "Chi": "經:發水", "Eng": "VIA: FAAT SHUI", "Delay": 2.5 },
+         { "ID": "rbxassetid://113894964801592", "Num": "290ᴀ", "Chi": "經:金隧 轉乘", "Eng": "▶▶安盛口岸", "Delay": 2.5 }
     ],
     "Fares": {
  "1": { "Full": "$8.5", "Half": "$4.3", "Para": "1/2" },
