@@ -696,7 +696,29 @@
     },
     "TotalStages": 3
   },
-       "295MY": {
+        "290ATY": {
+    "Displays": [
+      { "ID": "rbxassetid://106727946673778", "Num": "290ᴀ", "Chi": "景業邨", "Eng": "KING YIP ESTATE", "Delay": 4 },
+       { "ID": "rbxassetid://89185492719313", "Num": "290ᴀ", "Chi": "經:發水,西角", "Eng": "VIA: FAAT SHUI, WEST POINT", "Delay": 2.5 }
+    ],
+    "Fares": {
+ "1": { "Full": "$8.5", "Half": "$4.3", "Para": "1/2" },
+      "2": { "Full": "$4.9", "Half": "$2.5", "Para": "2/2" }
+    },
+    "TotalStages": 2
+  },
+    "290ATZ": {
+    "Displays": [
+      { "ID": "rbxassetid://134224146848920", "Num": "290ᴀ", "Chi": "置安花園", "Eng": "CHI ON GARDEN", "Delay": 4 },
+       { "ID": "rbxassetid://90105618868862", "Num": "290ᴀ", "Chi": "經:發水", "Eng": "VIA: FAAT SHUI", "Delay": 2.5 }
+    ],
+    "Fares": {
+ "1": { "Full": "$8.5", "Half": "$4.3", "Para": "1/2" },
+      "2": { "Full": "$4.3", "Half": "$2.2", "Para": "2/2" }
+    },
+    "TotalStages": 2
+  },
+  "295MY": {
     "Displays": [
       { "ID": "rbxassetid://87531481767094", "Num": "295ᴍ", "Chi": "海傍碼頭", "Eng": "PROMENADE PIER", "Delay": 4 },
        { "ID": "rbxassetid://89631032349362", "Num": "295ᴍ", "Chi": "經:貢景", "Eng": "VIA: KUNG KING", "Delay": 2.5 }
