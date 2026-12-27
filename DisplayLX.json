@@ -22,6 +22,30 @@
     },
     "TotalStages": 3
   },
+  "A31TP": {
+    "Displays": [
+      { "ID": "rbxassetid://137650474538642", "Num": "A31", "Chi": "機場", "Eng": "AIRPORT", "Delay": 4 },
+     { "ID": "rbxassetid://127523022750343", "Num": "A31", "Chi": "經:松鼠山隧道", "Eng": "VIA: SQUIRREL HILL TUNNEL", "Delay": 2.5 }
+    ],
+    "Fares": {
+       "1": { "Full": "$28.9", "Half": "$14.5", "Para": "1/3" },
+       "2": { "Full": "$23.4", "Half": "$11.7", "Para": "2/3" },
+       "3": { "Full": "$20.1", "Half": "$10.1", "Para": "3/3" }
+    },
+    "TotalStages": 3
+  },
+    "A31TS": {
+    "Displays": [
+      { "ID": "rbxassetid://106986707640985", "Num": "A31", "Chi": "琛灣", "Eng": "SHUM WAN", "Delay": 4 },
+      { "ID": "rbxassetid://74953951141527", "Num": "A31", "Chi": "直達 > 田灣", "Eng": "DIRECT > TIN WAN", "Delay": 2.5 }
+    ],
+    "Fares": {
+       "1": { "Full": "$28.9", "Half": "$14.5", "Para": "1/3" },
+       "2": { "Full": "$15.7", "Half": "$7.9", "Para": "2/3" },
+       "3": { "Full": "$7.2", "Half": "$3.6", "Para": "3/3" }
+    },
+    "TotalStages": 3
+  },
    "A32Y": {
     "Displays": [
       { "ID": "rbxassetid://81393565156262", "Num": "A32", "Chi": "機場", "Eng": "AIRPORT", "Delay": 4 }
