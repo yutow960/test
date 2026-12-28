@@ -25,7 +25,7 @@
   "A31TP": {
     "Displays": [
       { "ID": "rbxassetid://137650474538642", "Num": "A31", "Chi": "機場", "Eng": "AIRPORT", "Delay": 4 },
-     { "ID": "rbxassetid://127523022750343", "Num": "A31", "Chi": "經:松鼠山隧道", "Eng": "VIA: SQUIRREL HILL TUNNEL", "Delay": 2.5 }
+     { "ID": "rbxassetid://117846444371215", "Num": "A31", "Chi": "經:松鼠山隧道", "Eng": "VIA: SQUIRREL HILL TUNNEL", "Delay": 2.5 }
     ],
     "Fares": {
        "1": { "Full": "$28.9", "Half": "$14.5", "Para": "1/3" },
