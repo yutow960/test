@@ -275,7 +275,8 @@
     "Displays": [
       { "ID": "rbxassetid://122219074800648", "Num": "B3x", "Chi": "海傍碼頭", "Eng": "PROMENADE PIER", "Delay": 4 },
       { "ID": "rbxassetid://120787901629104", "Num": "B3x", "Chi": "直達 > 貢景站", "Eng": "DIRECT > KUNG KING STATION", "Delay": 2.5 },
-      { "ID": "rbxassetid://17777340740", "Num": "B3x", "Chi": "轉乘 > 哥頓", "Eng": "INTERCHANGE > GORDON", "Delay": 2.5 }
+      { "ID": "rbxassetid://108643421397792", "Num": "B3x", "Chi": "經:金隧 轉乘", "Eng": "▶▶副都心,哥頓", "Delay": 2.5 },
+       { "ID": "rbxassetid://91276264545199", "Num": "B3x", "Chi": "經:貢景 轉乘", "Eng": "▶▶東區,機場", "Delay": 2.5 }
     ],
     "Fares": {
        "1": { "Full": "$14.2", "Half": "$7.1", "Para": "1/3" },
